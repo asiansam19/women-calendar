@@ -1,0 +1,31 @@
+# Зависимости
+node_modules/
+.venv/
+venv/
+
+# Сборка
+dist/
+build/
+.next/
+.expo/
+
+# Окружение и секреты
+.env
+.env.*
+!.env.example
+
+# Логи
+*.log
+npm-debug.log*
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы
+.vscode/
+.idea/
+
+# Локальные настройки Claude
+.claude/settings.local.json
